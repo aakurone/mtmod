@@ -70,6 +70,8 @@ end module mtdefs
 ! Set most module variables private. A.Kuronen, 2010              !
 ! Function getseed(): seed from /dev/urandom, A.Kuronen, 2014     !
 ! Modified grnd() so that it does not return 1.0, A.Kuronen, 2022 !
+! Function igrnd(l,h) now gives the proper distribution:          !
+!   used floor() instead of int(). A.Kuronen, 2022                !
 !                                                                 !
 !-----------------------------------------------------------------!
 !

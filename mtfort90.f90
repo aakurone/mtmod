@@ -289,7 +289,7 @@ contains
     real(rk_mtmod) :: u,r
     u=grnd()
     r=(h-l+1)*u+l
-    igrnd=int(r)
+    igrnd=floor(r)
     return
   end function igrnd
 

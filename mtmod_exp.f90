@@ -16,10 +16,10 @@ program mtmod_exp
 
   integer :: seed              ! Seed for RNG
   integer :: irn_low,irn_high  ! Integer RN limits
-  integer,parameter :: offset=2,nmax=1000
+  integer,parameter :: offset=2,nmax=500
   integer :: i,irn,imax
   integer,allocatable :: hist(:)
-  real(rk) :: rn,scale=270.0
+  real(rk) :: rn,scale=100.0
   character(len=100) :: arg,fmt='(g12.4,5x,g12.4,5x,i12)'
 
   if (command_argument_count()/=2) then
@@ -36,8 +36,6 @@ program mtmod_exp
   end if
   call sgrnd(seed)
 
-  ! On purpose allocate one element below and above limits.
-  ! In the end they should be zero.
   allocate(hist(0:nmax))
   hist=0
   

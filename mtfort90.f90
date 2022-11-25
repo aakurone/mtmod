@@ -524,11 +524,11 @@ contains
 
     if (openok.and.readok) then
        rn=iand(rn,LMASK) ! Make it positive, i.e. zero the leftmost bit
-       if (printinfo) write(6,'(a,a,a,i0)') 'Seed from ',trim(rdev),': ',rn
+       if (printinfo) write(0,'(a,a,a,i0)') 'Seed from ',trim(rdev),': ',rn
     else
        call date_and_time(values=t)
        rn=t(7)+60*(t(6)+60*(t(5)+24*(t(3)-1+31*(t(2)-1+12*t(1)))))+t(8)
-       if (printinfo) write(6,'(a,i12)') 'Seed from time:',rn
+       if (printinfo) write(0,'(a,i12)') 'Seed from time:',rn
     end if
 
     getseed=rn

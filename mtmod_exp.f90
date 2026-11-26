@@ -42,7 +42,7 @@ program mtmod_exp
   do i=1,imax
      rn=grnd()
      irn=nint(scale*exp(rn))
-     hist(irn)=hist(irn)+1
+     if (irn>=0 .and. irn<=nmax) hist(irn)=hist(irn)+1
   end do
 
   do i=0,nmax

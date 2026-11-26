@@ -1,6 +1,7 @@
 
 module mtdefs
-  integer,parameter :: rk=selected_real_kind(10,40) ! This is double precision
+  use iso_fortran_env,only : real64
+  integer,parameter :: rk=real64
   integer :: ymax=0  ! Just for debug purposes.
 end module mtdefs
 
